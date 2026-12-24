@@ -1,0 +1,14 @@
+{
+	"geode": "4.10.0",
+	"gd": {
+		"android": "2.2074"
+	},
+	"id": "vibe.autodeco",
+	"name": "Auto Deco 10 Styles",
+	"version": "v1.0.0",
+	"developer": "kvadropedro189",
+	"description": "Decorates selected blocks in 10 styles",
+	"dependencies": {
+		"geode.node-ids": ">=v1.20.0"
+	}
+}
